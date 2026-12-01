@@ -1,9 +1,14 @@
 #--------------------------------------------------------
-# Biostatistic practical using R Software (2025) Week 8 MPH comparemeans
+# Biostatistic practical using R Software (2026) Week 8 MPH compare means
 #--------------------------------------------------------
 # Muhammad Adil ZA
 #--------------------------------------------------------
 # T-test, anova, pair t-test
+#--------------------------------------------------------
+# Topic learning outcomes 
+#1. Select paired or independent mean-comparison methods.
+#2. Check distributional and variance assumptions.
+#3. Interpret and report estimates, confidence intervals and tests.
 #--------------------------------------------------------
 
 #independent t-test
