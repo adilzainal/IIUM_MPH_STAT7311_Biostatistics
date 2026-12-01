@@ -67,8 +67,10 @@ install.packages("PMCMRplus")
 library(PMCMRplus)
 tamhaneT2Test(sbp ~ exercise, data = data.sav)
 
+install.packages("ggpubr")
 library("ggpubr")
 ggline(data.sav, x = "exercise", y = "sbp", 
-       add = c("mean_se"), 
+       add = c("mean_ci"), 
        order = c("Low", "Moderate", "High"),
-       ylab = "SBP (mmHg)", xlab = "Exercise")
+       ylab = "SBP (mmHg)", xlab = "Exercise") +
+       scale_y_continuous(breaks = seq(110, 130, by = 2))
