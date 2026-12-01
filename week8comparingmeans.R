@@ -28,6 +28,11 @@ t.test(data = data.sav, sbp ~ sex)
 t.test(data = data.sav, sbp ~ sex, var.equal=TRUE)
 t.test(data = data.sav, BMI ~ smoking, var.equal=FALSE)
 
+#one sided p value 
+# in 2 sided female is 0.8 mmHg higher than male and p value not sig 0.6699
+# in 1 sided we want to test whether female is less than male with p value not sig 0.665, -0.8 with 95% ci (-inf, +3.83)
+t.test(data = data.sav, sbp ~ sex, alternative = "less", var.equal=TRUE)
+
 #pair t-test
 describe(data.sav$wt)
 sd(data.sav$wt)
