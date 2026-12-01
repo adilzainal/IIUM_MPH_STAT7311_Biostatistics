@@ -51,13 +51,21 @@ describeBy(data.sav$sbp,data.sav$exercise,mat=TRUE)
 leveneTest(data = data.sav, sbp ~ exercise)
 fit <- aov(sbp ~ exercise, data=data.sav)
 summary(fit)
-TukeyHSD(fit) #post hoc test if p value is significant
+TukeyHSD(fit) #post hoc test if p value is significant, if levene not fullfilled use Tamhane's T2 
+
+install.packages("lsr")
+library(lsr)
+etaSquared(fit)
 
 describeBy(data.sav$wt2,data.sav$exercise,mat=TRUE)
 leveneTest(data = data.sav, wt2 ~ exercise)
 fit <- aov(wt2 ~ exercise,data=data.sav)
 summary(fit)
 TukeyHSD(fit) #post hoc test if p value is significant
+
+install.packages("PMCMRplus")
+library(PMCMRplus)
+tamhaneT2Test(sbp ~ exercise, data = data.sav)
 
 library("ggpubr")
 ggline(data.sav, x = "exercise", y = "sbp", 
