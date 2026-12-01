@@ -10,6 +10,9 @@
 #2. Check distributional and variance assumptions.
 #3. Interpret and report estimates, confidence intervals and tests.
 #--------------------------------------------------------
+setwd("~/Desktop/Medical Statistic/R MPH IIUM/stat7311")
+library(foreign)  # library to read .sav (SPSS) and .dta (STATA) files
+data.sav = read.spss("healthstatus.sav", to.data.frame = TRUE)  #SPSS
 
 #independent t-test
 library(readxl)
